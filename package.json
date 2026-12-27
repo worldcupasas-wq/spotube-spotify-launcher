@@ -1,0 +1,8 @@
+{
+  "name": "spotube-spotify-launcher",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}
